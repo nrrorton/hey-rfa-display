@@ -80,6 +80,9 @@
     </ToolchainSettings>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="button.inc">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="characters.inc">
       <SubType>Code</SubType>
     </Compile>

@@ -31,6 +31,7 @@ reset_handler:
 	OUT SPL, R16
 	
 	CALL initialize_gpio
+	CALL initialize_button
 
 	CALL display_clear
 
@@ -51,6 +52,11 @@ reset_handler:
 
 main_loop:
 
+	CALL update_button
+	LDS R20, button_stable_state
+
+	; Calculating character's byte offset.
+	; offset = character_index * 8
 	MOV R21, R20
 	LSL R21
 	LSL R21
@@ -67,6 +73,8 @@ main_loop:
 	ADC ZH, R22
 
 	CALL display_refresh
+
+	RJMP main_loop
 
 	; Critical Section
 	CLI
@@ -94,6 +102,7 @@ main_loop:
 .include "characters.inc"
 .include "message.inc"
 .include "timer.inc"
+.include "button.inc"
 
 ; End of main.asm
 ; Took far too long to realize I need a newline

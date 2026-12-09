@@ -1,5 +1,5 @@
 
-AVRASM ver. 2.2.8  C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm Wed Dec 09 16:20:31 2026
+AVRASM ver. 2.2.8  C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm Wed Dec 09 17:30:34 2026
 
 
 EQU  SIGNATURE_000 0000001e
@@ -703,32 +703,41 @@ EQU  bytes_per_character 00000008
 EQU  character_count 00000008
 EQU  timer_1_compare_value 00005b8d
 EQU  timer_1_config 0000000d
+EQU  button_pin   00000002
+EQU  button_debounce_threshold 00000003
 DSEG character_pending 00000100
+DSEG button_stable_state 00000101
+DSEG button_debounce_count 00000102
 CSEG reset_handler 00000034
-CSEG timer_1_compare_isr 000000cf
-CSEG initialize_gpio 0000005b
-CSEG display_clear 00000079
-CSEG initialize_timer1 000000b7
-CSEG main_loop    00000044
-CSEG characters   00000092
-CSEG display_refresh 00000089
-CSEG advance_character 000000b2
-CSEG shift_byte   00000065
-CSEG shift_byte_loop 00000066
-CSEG data_low     0000006a
-CSEG pulse_clock  0000006b
-CSEG shift_word   00000070
-CSEG display_row  0000007e
-CSEG display_delay 00000082
-CSEG display_delay_outer 00000083
-CSEG display_delay_inner 00000084
-CSEG display_refresh_loop 0000008a
-CSEG char_H       00000092
-CSEG char_E       00000096
-CSEG char_Y       0000009a
-CSEG char_SPACE   0000009e
-CSEG char_R       000000a2
-CSEG char_F       000000a6
-CSEG char_A       000000aa
-CSEG char_EXCLAMATION 000000ae
-CSEG advance_character_done 000000b6
+CSEG timer_1_compare_isr 000000d6
+CSEG initialize_gpio 00000062
+CSEG initialize_button 000000dc
+CSEG display_clear 00000080
+CSEG initialize_timer1 000000be
+CSEG main_loop    00000046
+CSEG update_button 000000e8
+CSEG characters   00000099
+CSEG display_refresh 00000090
+CSEG advance_character 000000b9
+CSEG shift_byte   0000006c
+CSEG shift_byte_loop 0000006d
+CSEG data_low     00000071
+CSEG pulse_clock  00000072
+CSEG shift_word   00000077
+CSEG display_row  00000085
+CSEG display_delay 00000089
+CSEG display_delay_outer 0000008a
+CSEG display_delay_inner 0000008b
+CSEG display_refresh_loop 00000091
+CSEG char_H       00000099
+CSEG char_E       0000009d
+CSEG char_Y       000000a1
+CSEG char_SPACE   000000a5
+CSEG char_R       000000a9
+CSEG char_F       000000ad
+CSEG char_A       000000b1
+CSEG char_EXCLAMATION 000000b5
+CSEG advance_character_done 000000bd
+CSEG read_button  000000e4
+CSEG button_state_changed 000000f2
+CSEG button_update_done 000000fe

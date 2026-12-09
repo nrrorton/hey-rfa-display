@@ -25,3 +25,10 @@
 ; ======================================
 .EQU timer_1_compare_value = 23437
 .EQU timer_1_config = (1<<WGM12)|(1<<CS12)|(1<<CS10)
+
+
+; ======================================
+; Button configuration
+; ======================================
+.EQU button_pin = 2
+.EQU button_debounce_threshold = 3 
