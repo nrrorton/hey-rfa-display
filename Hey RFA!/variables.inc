@@ -21,3 +21,13 @@ button_debounce_count:
 
 button_press_pending:
 	.BYTE 1
+
+melody_active:
+	.BYTE 1
+
+note_index:
+	.BYTE 1
+
+note_remaining:
+	.BYTE 1
+

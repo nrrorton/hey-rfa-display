@@ -44,3 +44,5 @@
  ; ======================================
  .EQU buzzer_pin = 6
  .EQU buzzer_test_compare_value = 70
+
+ .EQU melody_note_count = 5

@@ -101,7 +101,13 @@
     <Compile Include="main.asm">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="melody.inc">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="message.inc">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="notes.inc">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="shift_register.inc">

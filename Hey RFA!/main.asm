@@ -43,8 +43,10 @@ reset_handler:
 
 	CALL initialize_timer1
 
-	; Temp buzzer diagnostic
-	; CALL start_buzzer
+
+	CALL stop_buzzer
+	CALL initialize_melody
+
 
 	; Set global interrupt enable.
 	SEI
@@ -75,6 +77,7 @@ main_loop:
 	ADC ZH, R22
 
 	CALL display_refresh
+	CALL update_melody
 
 	; Button event processing
 	CALL update_button
@@ -89,6 +92,8 @@ main_loop:
 	; Clear the flag
 	LDI R17, 0
 	STS button_press_pending, R17
+
+	CALL start_melody
 
 process_character_event:
 
@@ -120,6 +125,8 @@ process_character_event:
 .include "timer.inc"
 .include "button.inc"
 .include "buzzer.inc"
+.include "notes.inc"
+.include "melody.inc"
 
 ; End of main.asm
 ; Took far too long to realize I need a newline

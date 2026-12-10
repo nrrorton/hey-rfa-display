@@ -49,6 +49,9 @@ start_buzzer:
 	LDI R16, timer_0_mode
 	OUT TCCR0A, R16
 
+	LDI R16, 0
+	OUT TCNT0, R16
+
 	LDI R16, timer_0_config
 	OUT TCCR0B, R16
 
@@ -68,4 +71,21 @@ stop_buzzer:
 	LDI R16, (1<<WGM01)
 	OUT TCCR0A, R16
 
+	; Driving PD6 low
 	CBI PORTD, buzzer_pin
+
+	RET
+
+
+; =================================================
+; Setting buzzer frequency
+; =================================================
+
+set_buzzer_frequency:
+
+	; We're passing in a supplied compare value through R16
+	; and writing to OCR0A.
+	OUT OCR0A, R16
+
+	RET
+
