@@ -32,6 +32,7 @@ reset_handler:
 	
 	CALL initialize_gpio
 	CALL initialize_button
+	CALL initialize_buzzer
 
 	CALL display_clear
 
@@ -41,6 +42,9 @@ reset_handler:
 	STS character_pending, R16
 
 	CALL initialize_timer1
+
+	; Temp buzzer diagnostic
+	; CALL start_buzzer
 
 	; Set global interrupt enable.
 	SEI
@@ -52,8 +56,6 @@ reset_handler:
 
 main_loop:
 
-	CALL update_button
-	LDS R20, button_stable_state
 
 	; Calculating character's byte offset.
 	; offset = character_index * 8
@@ -74,7 +76,21 @@ main_loop:
 
 	CALL display_refresh
 
-	RJMP main_loop
+	; Button event processing
+	CALL update_button
+	LDS R16, button_press_pending
+
+	CPI R16, 0
+
+	; If there isn't a pending button event
+	; skip to processing character even.
+	BREQ process_character_event
+
+	; Clear the flag
+	LDI R17, 0
+	STS button_press_pending, R17
+
+process_character_event:
 
 	; Critical Section
 	CLI
@@ -103,6 +119,7 @@ main_loop:
 .include "message.inc"
 .include "timer.inc"
 .include "button.inc"
+.include "buzzer.inc"
 
 ; End of main.asm
 ; Took far too long to realize I need a newline

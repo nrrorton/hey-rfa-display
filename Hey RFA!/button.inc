@@ -23,6 +23,7 @@ initialize_button:
 	LDI R16, 0
 	STS button_stable_state, R16
 	STS button_debounce_count, R16
+	STS button_press_pending, R16
 	
 
 	RET
@@ -68,6 +69,7 @@ update_button:
 
 	RET
 
+
 button_state_changed:
 
 	; Debounce counter
@@ -86,6 +88,18 @@ button_state_changed:
 	; Resetting the debounce counter
 	LDI R18, 0
 	STS button_debounce_count, R18
+
+	; Generating a button press event
+	; R16 represents raw state.
+	CPI R16, 0
+
+	; If it's not pressed, we move on without setting event.
+	BREQ button_update_done
+
+	; If it is, set button_press_pending
+	; R16 must be one if we're here.
+	STS button_press_pending, R16
+
 
 button_update_done:
 

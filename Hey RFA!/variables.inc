@@ -18,3 +18,6 @@ button_stable_state:
 
 button_debounce_count:
 	.BYTE 1
+
+button_press_pending:
+	.BYTE 1

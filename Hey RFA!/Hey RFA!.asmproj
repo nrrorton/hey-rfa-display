@@ -83,6 +83,9 @@
     <Compile Include="button.inc">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="buzzer.inc">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="characters.inc">
       <SubType>Code</SubType>
     </Compile>

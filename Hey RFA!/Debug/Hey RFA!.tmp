@@ -19,6 +19,7 @@
   <FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\message.inc</FILE>
   <FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\timer.inc</FILE>
   <FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE>
+  <FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\buzzer.inc</FILE>
  </INCLUDED_FILES>
  <OBJECT_FILES>
   <FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\Debug\Hey RFA!.obj</FILE>
@@ -34,16 +35,19 @@
   <character_pending><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\variables.inc</FILE><LINE>13</LINE></character_pending>
   <button_stable_state><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\variables.inc</FILE><LINE>16</LINE></button_stable_state>
   <button_debounce_count><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\variables.inc</FILE><LINE>19</LINE></button_debounce_count>
+  <button_press_pending><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\variables.inc</FILE><LINE>22</LINE></button_press_pending>
   <reset_handler><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm</FILE><LINE>22</LINE></reset_handler>
   <timer_1_compare_isr><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\timer.inc</FILE><LINE>49</LINE></timer_1_compare_isr>
   <initialize_gpio><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\gpio.inc</FILE><LINE>13</LINE></initialize_gpio>
   <initialize_button><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>15</LINE></initialize_button>
+  <initialize_buzzer><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\buzzer.inc</FILE><LINE>15</LINE></initialize_buzzer>
   <display_clear><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\display.inc</FILE><LINE>12</LINE></display_clear>
   <initialize_timer1><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\timer.inc</FILE><LINE>10</LINE></initialize_timer1>
-  <main_loop><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm</FILE><LINE>53</LINE></main_loop>
-  <update_button><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>51</LINE></update_button>
+  <main_loop><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm</FILE><LINE>57</LINE></main_loop>
   <characters><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\characters.inc</FILE><LINE>14</LINE></characters>
   <display_refresh><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\display.inc</FILE><LINE>65</LINE></display_refresh>
+  <update_button><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>52</LINE></update_button>
+  <process_character_event><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm</FILE><LINE>93</LINE></process_character_event>
   <advance_character><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\message.inc</FILE><LINE>11</LINE></advance_character>
   <shift_byte><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\shift_register.inc</FILE><LINE>13</LINE></shift_byte>
   <shift_byte_loop><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\shift_register.inc</FILE><LINE>17</LINE></shift_byte_loop>
@@ -64,8 +68,10 @@
   <char_A><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\characters.inc</FILE><LINE>34</LINE></char_A>
   <char_EXCLAMATION><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\characters.inc</FILE><LINE>37</LINE></char_EXCLAMATION>
   <advance_character_done><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\message.inc</FILE><LINE>22</LINE></advance_character_done>
-  <read_button><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>35</LINE></read_button>
-  <button_state_changed><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>71</LINE></button_state_changed>
-  <button_update_done><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>90</LINE></button_update_done>
+  <read_button><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>36</LINE></read_button>
+  <button_state_changed><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>73</LINE></button_state_changed>
+  <button_update_done><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc</FILE><LINE>104</LINE></button_update_done>
+  <start_buzzer><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\buzzer.inc</FILE><LINE>46</LINE></start_buzzer>
+  <stop_buzzer><FILE>C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\buzzer.inc</FILE><LINE>62</LINE></stop_buzzer>
  </LABELS>
 </ASSEMBLER_INFO>

@@ -1,26 +1,28 @@
 
-AVRASM ver. 2.2.8  C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm Wed Dec 09 17:30:34 2026
+AVRASM ver. 2.2.8  C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm Wed Dec 09 21:26:42 2026
 
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc'
 C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(6): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\constants.inc'
 C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(7): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\variables.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(99): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\gpio.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(100): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\shift_register.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(101): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\display.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(102): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\characters.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(103): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\message.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(104): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\timer.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(115): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\gpio.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(116): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\shift_register.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(117): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\display.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(118): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\characters.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(119): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\message.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(120): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\timer.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(121): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(122): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\buzzer.inc'
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc'
 C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(6): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\constants.inc'
 C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(7): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\variables.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(99): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\gpio.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(100): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\shift_register.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(101): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\display.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(102): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\characters.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(103): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\message.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(104): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\timer.inc'
-C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(115): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\gpio.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(116): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\shift_register.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(117): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\display.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(118): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\characters.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(119): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\message.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(120): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\timer.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(121): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\button.inc'
+C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(122): Including file 'C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\buzzer.inc'
                                  
                                  ;
                                  
@@ -1033,14 +1035,26 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  ; ======================================
                                  ; Timer configuration
                                  ; ======================================
+                                 ; Display timer
                                  .EQU timer_1_compare_value = 23437
                                  .EQU timer_1_config = (1<<WGM12)|(1<<CS12)|(1<<CS10)
+                                 
+                                 ; Buzzer timer
+                                 .EQU timer_0_mode = (1<<COM0A0)|(1<<WGM01)
+                                 .EQU timer_0_config = (1<<CS02)
                                  
                                  
                                  ; ======================================
                                  ; Button configuration
                                  ; ======================================
                                  .EQU button_pin = 2
+                                 .EQU button_debounce_threshold = 3
+                                 
+                                 
+                                  ; ======================================
+                                  ; Buzzer configuration
+                                  ; ======================================
+                                  .EQU buzzer_pin = 6
                                  .include "variables.inc"
                                  
                                   * variables.inc
@@ -1063,6 +1077,8 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  button_debounce_count:
 000102                           	.BYTE 1
                                  
+                                 button_press_pending:
+000103                           
                                  .cseg
                                  
                                  ; Reset vector
@@ -1071,7 +1087,7 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  ; Timer1 interrupt vector
                                  .org OC1Aaddr
-000016 c0bf                      RJMP timer_1_compare_isr
+000016 c0c5                      RJMP timer_1_compare_isr
                                  
                                  ; Reserve space for the interrupt vector table
                                  .org 0x0034
@@ -1087,20 +1103,24 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
 000037 ef0f                      	LDI R16, LOW(RAMEND)
 000038 bf0d                      	OUT SPL, R16
                                  	
-000039 940e 0062                 	CALL initialize_gpio
-00003b 940e 00dc                 	CALL initialize_button
+000039 940e 0068                 	CALL initialize_gpio
+00003b 940e 00e2                 	CALL initialize_button
+00003d 940e 010b                 	CALL initialize_buzzer
                                  
-00003d 940e 0080                 	CALL display_clear
+00003f 940e 0086                 	CALL display_clear
                                  
-00003f e040                      	LDI R20, 0
+000041 e040                      	LDI R20, 0
                                  
-000040 e000                      	LDI R16, 0
-000041 9300 0100                 	STS character_pending, R16
+000042 e000                      	LDI R16, 0
+000043 9300 0100                 	STS character_pending, R16
                                  
-000043 940e 00be                 	CALL initialize_timer1
+000045 940e 00c4                 	CALL initialize_timer1
+                                 
+                                 	; Temp buzzer diagnostic
+                                 	; CALL start_buzzer
                                  
                                  	; Set global interrupt enable.
-000045 9478                      	SEI
+000047 9478                      	SEI
                                  
                                  	
                                  
@@ -1109,46 +1129,58 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  main_loop:
                                  
-000046 940e 00e8                 	CALL update_button
-000048 9140 0101                 	LDS R20, button_stable_state
                                  
                                  	; Calculating character's byte offset.
                                  	; offset = character_index * 8
-00004a 2f54                      	MOV R21, R20
+000048 2f54                      	MOV R21, R20
+000049 0f55                      	LSL R21
+00004a 0f55                      	LSL R21
 00004b 0f55                      	LSL R21
-00004c 0f55                      	LSL R21
-00004d 0f55                      	LSL R21
                                  
                                  	; Converting the character table's word
                                  	; address into a byte address by multiplying by 2.
-00004e e0f1                      	LDI ZH, HIGH(characters<<1)
-00004f e3e2                      	LDI ZL, LOW(characters<<1)
+00004c e0f1                      	LDI ZH, HIGH(characters<<1)
+00004d e3ee                      	LDI ZL, LOW(characters<<1)
                                  
-000050 e060                      	LDI R22, 0
+00004e e060                      	LDI R22, 0
                                  
-000051 0fe5                      	ADD ZL, R21
-000052 1ff6                      	ADC ZH, R22
+00004f 0fe5                      	ADD ZL, R21
+000050 1ff6                      	ADC ZH, R22
                                  
-000053 940e 0090                 	CALL display_refresh
+000051 940e 0096                 	CALL display_refresh
                                  
-000055 cff0                      	RJMP main_loop
+                                 	; Button event processing
+000053 940e 00f0                 	CALL update_button
+000055 9100 0103                 	LDS R16, button_press_pending
+                                 
+000057 3000                      	CPI R16, 0
+                                 
+                                 	; If there isn't a pending button event
+                                 	; skip to processing character even.
+000058 f019                      	BREQ process_character_event
+                                 
+                                 	; Clear the flag
+000059 e010                      	LDI R17, 0
+00005a 9310 0103                 	STS button_press_pending, R17
+                                 
+                                 process_character_event:
                                  
                                  	; Critical Section
-000056 94f8                      	CLI
+00005c 94f8                      	CLI
                                  
-000057 9100 0100                 	LDS R16, character_pending
-000059 e010                      	LDI R17, 0
-00005a 9310 0100                 	STS character_pending, R17
+00005d 9100 0100                 	LDS R16, character_pending
+00005f e010                      	LDI R17, 0
+000060 9310 0100                 	STS character_pending, R17
                                  
-00005c 9478                      	SEI
+000062 9478                      	SEI
                                  
                                  	; Processing the character event
-00005d 3000                      	CPI R16, 0
-00005e f339                      	BREQ main_loop
+000063 3000                      	CPI R16, 0
+000064 f319                      	BREQ main_loop
                                  
-00005f 940e 00b9                 	CALL advance_character
+000065 940e 00bf                 	CALL advance_character
                                  
-000061 cfe4                      	RJMP main_loop
+000067 cfe0                      	RJMP main_loop
                                  
                                  
                                  ; Included files
@@ -1169,19 +1201,19 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  initialize_gpio:
                                  
                                  	; C equivalent: PORTB &= ~matrix_pin_mask;
-000062 e308                      	LDI R16, matrix_pin_mask
-000063 b115                      	IN R17, PORTB
-000064 9500                      	COM R16
-000065 2301                      	AND R16, R17
-000066 b905                      	OUT PORTB, R16
+000068 e308                      	LDI R16, matrix_pin_mask
+000069 b115                      	IN R17, PORTB
+00006a 9500                      	COM R16
+00006b 2301                      	AND R16, R17
+00006c b905                      	OUT PORTB, R16
                                  
                                  	; C equivalent: DDRB |= matrix_pin_mask;
-000067 e308                      	LDI R16, matrix_pin_mask
-000068 b114                      	IN R17, DDRB
-000069 2b01                      	OR R16, R17
-00006a b904                      	OUT DDRB, R16
+00006d e308                      	LDI R16, matrix_pin_mask
+00006e b114                      	IN R17, DDRB
+00006f 2b01                      	OR R16, R17
+000070 b904                      	OUT DDRB, R16
                                  
-00006b 9508                      	RET
+000071 9508                      	RET
                                  
                                  .include "shift_register.inc"
                                  
@@ -1198,29 +1230,29 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  shift_byte:
                                  
-00006c e018                      	LDI R17, 8
+000072 e018                      	LDI R17, 8
                                  
                                  shift_byte_loop:
                                  
-00006d 0f00                      	LSL R16
+000073 0f00                      	LSL R16
                                  
-00006e f410                      	BRCC data_low
+000074 f410                      	BRCC data_low
                                  
-00006f 9a2b                      	SBI PORTB, data_pin
-000070 c001                      	RJMP pulse_clock
+000075 9a2b                      	SBI PORTB, data_pin
+000076 c001                      	RJMP pulse_clock
                                  
                                  data_low:
-000071 982b                      	CBI PORTB, data_pin
+000077 982b                      	CBI PORTB, data_pin
                                  
                                  pulse_clock:
-000072 9a2d                      	SBI PORTB, clock_pin
-000073 982d                      	CBI PORTB, clock_pin
+000078 9a2d                      	SBI PORTB, clock_pin
+000079 982d                      	CBI PORTB, clock_pin
                                  
                                  
-000074 951a                      	DEC R17
-000075 f7b9                      	BRNE shift_byte_loop
+00007a 951a                      	DEC R17
+00007b f7b9                      	BRNE shift_byte_loop
                                  
-000076 9508                      	RET
+00007c 9508                      	RET
                                  
                                  
                                  ; ==========================================
@@ -1230,16 +1262,16 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  shift_word:
                                  
-000077 2f09                      	MOV R16, R25
-000078 940e 006c                 	CALL shift_byte
+00007d 2f09                      	MOV R16, R25
+00007e 940e 0072                 	CALL shift_byte
                                  
-00007a 2f08                      	MOV R16, R24
-00007b 940e 006c                 	CALL shift_byte
+000080 2f08                      	MOV R16, R24
+000081 940e 0072                 	CALL shift_byte
                                  
-00007d 9a2c                      	SBI PORTB, latch_pin
-00007e 982c                      	CBI PORTB, latch_pin
+000083 9a2c                      	SBI PORTB, latch_pin
+000084 982c                      	CBI PORTB, latch_pin
                                  
-00007f 9508                      	RET
+000085 9508                      	RET
                                  
                                  .include "display.inc"
                                  
@@ -1255,12 +1287,12 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  display_clear:
                                  
-000080 e090                      	LDI R25, 0x00
-000081 ef8f                      	LDI R24, 0xFF
+000086 e090                      	LDI R25, 0x00
+000087 ef8f                      	LDI R24, 0xFF
                                  
-000082 940e 0077                 	CALL shift_word
+000088 940e 007d                 	CALL shift_word
                                  
-000084 9508                      	RET
+00008a 9508                      	RET
                                  
                                  ; =================================================
                                  ; Display row
@@ -1270,10 +1302,10 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  display_row:
                                  
-000085 9580                      	COM R24
-000086 940e 0077                 	CALL shift_word
+00008b 9580                      	COM R24
+00008c 940e 007d                 	CALL shift_word
                                  
-000088 9508                      	RET
+00008e 9508                      	RET
                                  
                                  
                                  ; =================================================
@@ -1283,21 +1315,21 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  display_delay:
                                  
-000089 e125                      	LDI R18, 21
+00008f e125                      	LDI R18, 21
                                  
                                  display_delay_outer:
                                  
-00008a ef3a                      	LDI R19, 250
+000090 ef3a                      	LDI R19, 250
                                  
                                  display_delay_inner:
                                  
-00008b 953a                      	DEC R19
-00008c f7f1                      	BRNE display_delay_inner             ; 250 iterations per inner loop
+000091 953a                      	DEC R19
+000092 f7f1                      	BRNE display_delay_inner             ; 250 iterations per inner loop
                                  
-00008d 952a                      	DEC R18
-00008e f7d9                      	BRNE display_delay_outer             ; 21 iterations per outer
+000093 952a                      	DEC R18
+000094 f7d9                      	BRNE display_delay_outer             ; 21 iterations per outer
                                  
-00008f 9508                      	RET
+000095 9508                      	RET
                                  
                                  
                                  ; =================================================
@@ -1308,19 +1340,19 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  display_refresh:
                                  
-000090 e091                      	LDI R25, 0x01
+000096 e091                      	LDI R25, 0x01
                                  
                                  display_refresh_loop:
                                  
-000091 9185                      	LPM R24, Z+
+000097 9185                      	LPM R24, Z+
                                  
-000092 940e 0085                 	CALL display_row
-000094 940e 0089                 	CALL display_delay
+000098 940e 008b                 	CALL display_row
+00009a 940e 008f                 	CALL display_delay
                                  
-000096 0f99                      	LSL R25
-000097 f7c9                      	BRNE display_refresh_loop
+00009c 0f99                      	LSL R25
+00009d f7c9                      	BRNE display_refresh_loop
                                  
-000098 9508                      	RET
+00009e 9508                      	RET
                                  .include "characters.inc"
                                  
                                   * characters.inc
@@ -1338,52 +1370,52 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  characters:
                                  
                                  char_H:
-000099 4200
-00009a 7e42
-00009b 4242
-00009c 0042                      	.DB 0x00, 0x42, 0x42, 0x7E, 0x42, 0x42, 0x42, 0x00
+00009f 4200
+0000a0 7e42
+0000a1 4242
+0000a2 0042                      	.DB 0x00, 0x42, 0x42, 0x7E, 0x42, 0x42, 0x42, 0x00
                                  
                                  char_E:
-00009d 3e00
-00009e 0202
-00009f 023e
-0000a0 003e                      	.DB 0x00, 0x3E, 0x02, 0x02, 0x3E, 0x02, 0x3E, 0x00
+0000a3 3e00
+0000a4 0202
+0000a5 023e
+0000a6 003e                      	.DB 0x00, 0x3E, 0x02, 0x02, 0x3E, 0x02, 0x3E, 0x00
                                  
                                  char_Y:
-0000a1 4200
-0000a2 1824
-0000a3 1818
-0000a4 0018                      	.DB 0x00, 0x42, 0x24, 0x18, 0x18, 0x18, 0x18, 0x00
+0000a7 4200
+0000a8 1824
+0000a9 1818
+0000aa 0018                      	.DB 0x00, 0x42, 0x24, 0x18, 0x18, 0x18, 0x18, 0x00
                                  
                                  char_SPACE:
-0000a5 0000
-0000a6 0000
-0000a7 0000
-0000a8 0000                      	.DB 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
+0000ab 0000
+0000ac 0000
+0000ad 0000
+0000ae 0000                      	.DB 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
                                  
                                  char_R:
-0000a9 1e00
-0000aa 1e12
-0000ab 0a06
-0000ac 0012                      	.DB 0x00, 0x1E, 0x12, 0x1E, 0x06, 0x0A, 0x12, 0x00
+0000af 1e00
+0000b0 1e12
+0000b1 0a06
+0000b2 0012                      	.DB 0x00, 0x1E, 0x12, 0x1E, 0x06, 0x0A, 0x12, 0x00
                                  
                                  char_F:
-0000ad 3e00
-0000ae 0202
-0000af 021e
-0000b0 0002                      	.DB 0x00, 0x3E, 0x02, 0x02, 0x1E, 0x02, 0x02, 0x00
+0000b3 3e00
+0000b4 0202
+0000b5 021e
+0000b6 0002                      	.DB 0x00, 0x3E, 0x02, 0x02, 0x1E, 0x02, 0x02, 0x00
                                  
                                  char_A:
-0000b1 1800
-0000b2 2424
-0000b3 243c
-0000b4 0024                      	.DB 0x00, 0x18, 0x24, 0x24, 0x3C, 0x24, 0x24, 0x00
+0000b7 1800
+0000b8 2424
+0000b9 243c
+0000ba 0024                      	.DB 0x00, 0x18, 0x24, 0x24, 0x3C, 0x24, 0x24, 0x00
                                  
                                  char_EXCLAMATION:
-0000b5 1800
-0000b6 1818
-0000b7 0018
-0000b8 0018                      	.DB 0x00, 0x18, 0x18, 0x18, 0x18, 0x00, 0x18, 0x00
+0000bb 1800
+0000bc 1818
+0000bd 0018
+0000be 0018                      	.DB 0x00, 0x18, 0x18, 0x18, 0x18, 0x00, 0x18, 0x00
                                  
                                  
                                  .include "message.inc"
@@ -1399,18 +1431,18 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                   advance_character:
                                  
-0000b9 9543                      	INC R20
+0000bf 9543                      	INC R20
                                  
                                  	; Return if the incremented character index
                                  	; is still within the valid range (0-7)
-0000ba 3048                      	CPI R20, character_count
-0000bb f008                      	BRLO advance_character_done
+0000c0 3048                      	CPI R20, character_count
+0000c1 f008                      	BRLO advance_character_done
                                  
-0000bc e040                      	LDI R20, 0
+0000c2 e040                      	LDI R20, 0
                                  
                                  advance_character_done:
                                  	
-0000bd 9508                      	RET
+0000c3 9508                      	RET
                                  
                                  
                                  .include "timer.inc"
@@ -1426,34 +1458,34 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  initialize_timer1:
                                  
                                  	; Stopping Timer1 and clearing configuration
-0000be e000                      	LDI R16, 0
-0000bf 9300 0081                 	STS TCCR1B, R16
-0000c1 9300 0080                 	STS TCCR1A, R16
-0000c3 9300 0085                 	STS TCNT1H, R16
-0000c5 9300 0084                 	STS TCNT1L, R16
+0000c4 e000                      	LDI R16, 0
+0000c5 9300 0081                 	STS TCCR1B, R16
+0000c7 9300 0080                 	STS TCCR1A, R16
+0000c9 9300 0085                 	STS TCNT1H, R16
+0000cb 9300 0084                 	STS TCNT1L, R16
                                  
                                  	; OCR1A holds our compare threshold. We'll compare
                                  	; this value (23,437) with the current timer. Once there, 
                                  	; our interrupt will trigger.
-0000c7 e50b                      	LDI R16, HIGH(timer_1_compare_value)
-0000c8 9300 0089                 	STS OCR1AH, R16
-0000ca e80d                      	LDI R16, LOW(timer_1_compare_value)
-0000cb 9300 0088                 	STS OCR1AL, R16
+0000cd e50b                      	LDI R16, HIGH(timer_1_compare_value)
+0000ce 9300 0089                 	STS OCR1AH, R16
+0000d0 e80d                      	LDI R16, LOW(timer_1_compare_value)
+0000d1 9300 0088                 	STS OCR1AL, R16
                                  
                                  	; Clearing any pending Timer1 compare match flag
-0000cd e002                      	LDI R16, (1<<OCF1A)
-0000ce bb06                      	OUT TIFR1, R16
+0000d3 e002                      	LDI R16, (1<<OCF1A)
+0000d4 bb06                      	OUT TIFR1, R16
                                  
                                  	; Enable the flag now
-0000cf e002                      	LDI R16, (1<<OCIE1A)
-0000d0 9300 006f                 	STS TIMSK1, R16
+0000d5 e002                      	LDI R16, (1<<OCIE1A)
+0000d6 9300 006f                 	STS TIMSK1, R16
                                  
                                  	; This selects CTC mode and starts Timer1 with
                                  	; prescaler = 1024.
-0000d2 e00d                      	LDI R16, timer_1_config
-0000d3 9300 0081                 	STS TCCR1B, R16
+0000d8 e00d                      	LDI R16, timer_1_config
+0000d9 9300 0081                 	STS TCCR1B, R16
                                  
-0000d5 9508                      	RET
+0000db 9508                      	RET
                                  
                                  
                                  ; =================================================
@@ -1465,14 +1497,14 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  timer_1_compare_isr:
                                  
                                  	; Need to safely preserve the state of R16
-0000d6 930f                      	PUSH R16
+0000dc 930f                      	PUSH R16
                                  
-0000d7 e001                      	LDI R16, 1
-0000d8 9300 0100                 	STS character_pending, R16
+0000dd e001                      	LDI R16, 1
+0000de 9300 0100                 	STS character_pending, R16
                                  
-0000da 910f                      	POP R16
+0000e0 910f                      	POP R16
                                  
-0000db 9518                      	RETI
+0000e1 9518                      	RETI
                                  
                                  .include "button.inc"
                                  
@@ -1492,17 +1524,18 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  initialize_button:
                                  
                                  	; Settings PD2 as an input
-0000dc 9852                      	CBI DDRD, button_pin
+0000e2 9852                      	CBI DDRD, button_pin
                                  
                                  	; Enabling pull up resistor
-0000dd 9a5a                      	SBI PORTD, button_pin
+0000e3 9a5a                      	SBI PORTD, button_pin
                                  
-0000de e000                      	LDI R16, 0
-0000df 9300 0101                 	STS button_stable_state, R16
-0000e1 9300 0102                 	STS button_debounce_count, R16
+0000e4 e000                      	LDI R16, 0
+0000e5 9300 0101                 	STS button_stable_state, R16
+0000e7 9300 0102                 	STS button_debounce_count, R16
+0000e9 9300 0103                 	STS button_press_pending, R16
                                  	
                                  
-0000e3 9508                      	RET
+0000eb 9508                      	RET
                                  
                                  
                                  ; ======================================
@@ -1511,14 +1544,14 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  read_button:
                                  
-0000e4 e000                      	LDI R16, 0
+0000ec e000                      	LDI R16, 0
                                  
                                  	; Skip next instruction if bit in I/O register is set.
                                  	; Button released means PIND = 1 and we return R16 = 0.
-0000e5 9b4a                      	SBIS PIND, button_pin
-0000e6 e001                      	LDI R16, 1
+0000ed 9b4a                      	SBIS PIND, button_pin
+0000ee e001                      	LDI R16, 1
                                  
-0000e7 9508                      	RET
+0000ef 9508                      	RET
                                  
                                  
                                  ; ======================================
@@ -1527,48 +1560,132 @@ C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm(105): Inclu
                                  
                                  update_button:
                                  
-0000e8 940e 00e4                 	CALL read_button
+0000f0 940e 00ec                 	CALL read_button
                                  
                                  	
-0000ea 9110 0101                 	LDS R17, button_stable_state
+0000f2 9110 0101                 	LDS R17, button_stable_state
                                  
                                  	; Comparing stable state with raw state 
                                  	; returned by read_button
-0000ec 1701                      	CP R16, R17
+0000f4 1701                      	CP R16, R17
                                  
                                  	; Branch if they are unequal
-0000ed f421                      	BRNE button_state_changed
+0000f5 f421                      	BRNE button_state_changed
                                  
                                  	; Reset the debounce counter if not
-0000ee e020                      	LDI R18, 0
-0000ef 9320 0102                 	STS button_debounce_count, R18
+0000f6 e020                      	LDI R18, 0
+0000f7 9320 0102                 	STS button_debounce_count, R18
                                  
-0000f1 9508                      	RET
+0000f9 9508                      	RET
+                                 
                                  
                                  button_state_changed:
                                  
                                  	; Debounce counter
-0000f2 9120 0102                 	LDS R18, button_debounce_count
-0000f4 9523                      	INC R18
+0000fa 9120 0102                 	LDS R18, button_debounce_count
+0000fc 9523                      	INC R18
                                  
-0000f5 9320 0102                 	STS button_debounce_count, R18
+0000fd 9320 0102                 	STS button_debounce_count, R18
                                  
                                  	; Compare the count against the threshold (3).
-0000f7 3023                      	CPI R18, button_debounce_threshold
+0000ff 3023                      	CPI R18, button_debounce_threshold
                                  
-0000f8 f028                      	BRLO button_update_done
+000100 f048                      	BRLO button_update_done
                                  
-0000f9 9300 0101                 	STS button_stable_state, R16
+000101 9300 0101                 	STS button_stable_state, R16
                                  
                                  	; Resetting the debounce counter
-0000fb e020                      	LDI R18, 0
-0000fc 9320 0102                 	STS button_debounce_count, R18
+000103 e020                      	LDI R18, 0
+000104 9320 0102                 	STS button_debounce_count, R18
+                                 
+                                 	; Generating a button press event
+                                 	; R16 represents raw state.
+000106 3000                      	CPI R16, 0
+                                 
+                                 	; If it's not pressed, we move on without setting event.
+000107 f011                      	BREQ button_update_done
+                                 
+                                 	; If it is, set button_press_pending
+                                 	; R16 must be one if we're here.
+000108 9300 0103                 	STS button_press_pending, R16
+                                 
                                  
                                  button_update_done:
                                  
-0000fe 9508                      	RET
+00010a 9508                      	RET
+                                 
+                                 .include "buzzer.inc"
+                                 
+                                  * buzzer.inc
+                                  *
+                                  */ 
                                  
                                  
+                                 ; Handling passive buzzer config, tone generation,
+                                 ; and nonblocking melody playback.
+                                 
+                                 
+                                 ; ================================================
+                                 ; Initialize buzzer GPIO and Timer0
+                                 ; ================================================
+                                 
+                                 initialize_buzzer:
+                                 
+                                 	; Initial low output for buzzer_pin
+00010b 985e                      	CBI PORTD, buzzer_pin
+                                 
+                                 	; PD6 set as output
+00010c 9a56                      	SBI DDRD, buzzer_pin
+                                 
+                                 	; Stop the timer
+00010d e000                      	LDI R16, 0
+00010e bd05                      	OUT TCCR0B, R16
+                                 
+                                 	; Configure CTC mode
+00010f e402                      	LDI R16, timer_0_mode
+000110 bd04                      	OUT TCCR0A, R16
+                                 
+000111 e000                      	LDI R16, 0
+000112 bd06                      	OUT TCNT0, R16
+                                 
+                                 	; Set our compare value to achieve 440 Hz
+000113 e406                      	LDI R16, buzzer_test_compare_value
+000114 bd07                      	OUT OCR0A, R16
+                                 
+                                 
+000115 9508                      	RET
+                                 
+                                 
+                                 ; =================================================
+                                 ; Start buzzer tone
+                                 ; =================================================
+                                 
+                                 start_buzzer:
+                                 
+                                 	; Reconnect OC0A and configure CTC mode.
+000116 e402                      	LDI R16, timer_0_mode
+000117 bd04                      	OUT TCCR0A, R16
+                                 
+000118 e004                      	LDI R16, timer_0_config
+000119 bd05                      	OUT TCCR0B, R16
+                                 
+00011a 9508                      	RET
+                                 
+                                 
+                                 ; =================================================
+                                 ; Stop buzzer tone
+                                 ; =================================================
+                                 
+                                 stop_buzzer:
+                                 
+00011b e000                      	LDI R16, 0
+00011c bd05                      	OUT TCCR0B, R16
+                                 
+                                 	; Disconnect OC0A while maintaining CTC mode.
+00011d e002                      	LDI R16, (1<<WGM01)
+00011e bd04                      	OUT TCCR0A, R16
+                                 
+00011f 985e                      
                                  ; End of main.asm
                                  ; Took far too long to realize I need a newline
 
@@ -1590,7 +1707,7 @@ counted separately from r26..r31 here.
 "ATmega328P" register use summary:
 x  :   0 y  :   0 z  :   1 r0 :   0 r1 :   0 r2 :   0 r3 :   0 r4 :   0 
 r5 :   0 r6 :   0 r7 :   0 r8 :   0 r9 :   0 r10:   0 r11:   0 r12:   0 
-r13:   0 r14:   0 r15:   0 r16:  44 r17:  10 r18:  10 r19:   2 r20:   6 
+r13:   0 r14:   0 r15:   0 r16:  65 r17:  12 r18:  10 r19:   2 r20:   5 
 r21:   5 r22:   2 r23:   0 r24:   4 r25:   4 r26:   0 r27:   0 r28:   0 
 r29:   0 r30:   2 r31:   2 
 Registers used: 12 out of 35 (34.3%)
@@ -1598,30 +1715,30 @@ Registers used: 12 out of 35 (34.3%)
 "ATmega328P" instruction use summary:
 .lds  :   0 .sts  :   0 adc   :   1 add   :   1 adiw  :   0 and   :   1 
 andi  :   0 asr   :   0 bclr  :   0 bld   :   0 brbc  :   0 brbs  :   0 
-brcc  :   1 brcs  :   0 break :   0 breq  :   1 brge  :   0 brhc  :   0 
+brcc  :   1 brcs  :   0 break :   0 breq  :   3 brge  :   0 brhc  :   0 
 brhs  :   0 brid  :   0 brie  :   0 brlo  :   2 brlt  :   0 brmi  :   0 
 brne  :   5 brpl  :   0 brsh  :   0 brtc  :   0 brts  :   0 brvc  :   0 
-brvs  :   0 bset  :   0 bst   :   0 call  :  14 cbi   :   4 cbr   :   0 
+brvs  :   0 bset  :   0 bst   :   0 call  :  15 cbi   :   6 cbr   :   0 
 clc   :   0 clh   :   0 cli   :   2 cln   :   0 clr   :   0 cls   :   0 
 clt   :   0 clv   :   0 clz   :   0 com   :   2 cp    :   1 cpc   :   0 
-cpi   :   3 cpse  :   0 dec   :   3 eor   :   0 fmul  :   0 fmuls :   0 
+cpi   :   5 cpse  :   0 dec   :   3 eor   :   0 fmul  :   0 fmuls :   0 
 fmulsu:   0 icall :   0 ijmp  :   0 in    :   2 inc   :   2 jmp   :   0 
-ld    :   0 ldd   :   0 ldi   :  29 lds   :   4 lpm   :   1 lsl   :   5 
+ld    :   0 ldd   :   0 ldi   :  38 lds   :   4 lpm   :   1 lsl   :   5 
 lsr   :   0 mov   :   3 movw  :   0 mul   :   0 muls  :   0 mulsu :   0 
-neg   :   0 nop   :   0 or    :   1 ori   :   0 out   :   5 pop   :   1 
-push  :   1 rcall :   0 ret   :  13 reti  :   1 rjmp  :   5 rol   :   0 
-ror   :   0 sbc   :   0 sbci  :   0 sbi   :   4 sbic  :   0 sbis  :   1 
+neg   :   0 nop   :   0 or    :   1 ori   :   0 out   :  13 pop   :   1 
+push  :   1 rcall :   0 ret   :  15 reti  :   1 rjmp  :   4 rol   :   0 
+ror   :   0 sbc   :   0 sbci  :   0 sbi   :   5 sbic  :   0 sbis  :   1 
 sbiw  :   0 sbr   :   0 sbrc  :   0 sbrs  :   0 sec   :   0 seh   :   0 
 sei   :   2 sen   :   0 ser   :   0 ses   :   0 set   :   0 sev   :   0 
-sez   :   0 sleep :   0 spm   :   0 st    :   0 std   :   0 sts   :  17 
+sez   :   0 sleep :   0 spm   :   0 st    :   0 std   :   0 sts   :  20 
 sub   :   0 subi  :   0 swap  :   0 tst   :   0 wdr   :   0 
 Instructions used: 32 out of 113 (28.3%)
 
 "ATmega328P" memory use summary [bytes]:
 Segment   Begin    End      Code   Data   Used    Size   Use%
 ---------------------------------------------------------------
-[.cseg] 0x000000 0x0001fe    346     64    410   32768   1.3%
-[.dseg] 0x000100 0x000103      0      3      3    2048   0.1%
+[.cseg] 0x000000 0x000240    412     64    476   32768   1.5%
+[.dseg] 0x000100 0x000104      0      4      4    2048   0.2%
 [.eseg] 0x000000 0x000000      0      0      0    1024   0.0%
 
 Assembly complete, 0 errors, 0 warnings
