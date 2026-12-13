@@ -14,7 +14,7 @@ initialize_melody:
 	LDI R16, 0
 	STS melody_active, R16
 	STS note_index, R16
-	STS note_remaining, R16
+	STS note_time_remaining, R16
 
 	RET
 
@@ -50,7 +50,7 @@ load_note:
 	LPM R17, Z
 
 	; Storing note duration in SRAM. R17 will be modified elsewhere.
-	STS note_remaining, R17
+	STS note_time_remaining, R17
 
 	; Routine written specifically to accept OCR0A compare value.
 	CALL set_buzzer_frequency
@@ -105,12 +105,12 @@ update_melody:
 	BREQ update_melody_done
 
 	; Decrementing the remaining note duration.
-	LDS R16, note_remaining
+	LDS R16, note_time_remaining
 	DEC R16
-	STS note_remaining, R16
+	STS note_time_remaining, R16
 
-	; If duration isn't zero, again branch to 
-	; update_melody_done.
+	; If duration remaining is zero, don't branch
+	; and instead, change note below.
 	BRNE update_melody_done
 
 	; Incrementing note index.

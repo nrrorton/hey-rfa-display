@@ -31,10 +31,6 @@ initialize_buzzer:
 	LDI R16, 0
 	OUT TCNT0, R16
 
-	; Set our compare value to achieve 440 Hz
-	LDI R16, buzzer_test_compare_value
-	OUT OCR0A, R16
-
 
 	RET
 

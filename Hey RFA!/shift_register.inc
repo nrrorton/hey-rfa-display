@@ -16,6 +16,7 @@ shift_byte:
 
 shift_byte_loop:
 
+	; R16 contains the bits we want to transfer.
 	LSL R16
 
 	BRCC data_low

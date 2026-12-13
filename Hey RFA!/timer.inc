@@ -28,7 +28,7 @@ initialize_timer1:
 	LDI R16, (1<<OCF1A)
 	OUT TIFR1, R16
 
-	; Enable the flag now
+	; Enable OCIE1A timer events to request interrupt.
 	LDI R16, (1<<OCIE1A)
 	STS TIMSK1, R16
 

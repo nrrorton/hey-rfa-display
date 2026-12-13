@@ -1,5 +1,5 @@
 
-AVRASM ver. 2.2.8  C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm Thu Dec 10 10:43:05 2026
+AVRASM ver. 2.2.8  C:\Users\nrror\Documents\Atmel Studio\7.0\Hey RFA!\Hey RFA!\main.asm Sat Dec 12 21:07:01 2026
 
 
 EQU  SIGNATURE_000 0000001e
@@ -708,7 +708,6 @@ EQU  timer_0_config 00000004
 EQU  button_pin   00000002
 EQU  button_debounce_threshold 00000003
 EQU  buzzer_pin   00000006
-EQU  buzzer_test_compare_value 00000046
 EQU  melody_note_count 00000005
 DSEG character_pending 00000100
 DSEG button_stable_state 00000101
@@ -716,7 +715,7 @@ DSEG button_debounce_count 00000102
 DSEG button_press_pending 00000103
 DSEG melody_active 00000104
 DSEG note_index   00000105
-DSEG note_remaining 00000106
+DSEG note_time_remaining 00000106
 CSEG reset_handler 00000034
 CSEG timer_1_compare_isr 000000e4
 CSEG initialize_gpio 00000070
@@ -724,15 +723,15 @@ CSEG initialize_button 000000ea
 CSEG initialize_buzzer 00000113
 CSEG display_clear 0000008e
 CSEG initialize_timer1 000000cc
-CSEG stop_buzzer  00000125
-CSEG initialize_melody 00000132
+CSEG stop_buzzer  00000123
+CSEG initialize_melody 00000130
 CSEG main_loop    0000004c
 CSEG characters   000000a7
 CSEG display_refresh 0000009e
-CSEG update_melody 0000015a
+CSEG update_melody 00000158
 CSEG update_button 000000f8
 CSEG process_character_event 00000064
-CSEG start_melody 0000014d
+CSEG start_melody 0000014b
 CSEG advance_character 000000c7
 CSEG shift_byte   0000007a
 CSEG shift_byte_loop 0000007b
@@ -756,15 +755,15 @@ CSEG advance_character_done 000000cb
 CSEG read_button  000000f4
 CSEG button_state_changed 00000102
 CSEG button_update_done 00000112
-CSEG start_buzzer 0000011e
-CSEG set_buzzer_frequency 0000012b
-CSEG victory_melody 0000012d
-CSEG C4           0000012d
-CSEG E4           0000012e
-CSEG G4           0000012f
-CSEG C5           00000130
-CSEG G5           00000131
-CSEG load_note    0000013a
-CSEG start_melody_done 00000159
-CSEG update_melody_done 00000173
-CSEG update_melody_next_note 00000171
+CSEG start_buzzer 0000011c
+CSEG set_buzzer_frequency 00000129
+CSEG victory_melody 0000012b
+CSEG C4           0000012b
+CSEG E4           0000012c
+CSEG G4           0000012d
+CSEG C5           0000012e
+CSEG G5           0000012f
+CSEG load_note    00000138
+CSEG start_melody_done 00000157
+CSEG update_melody_done 00000171
+CSEG update_melody_next_note 0000016f

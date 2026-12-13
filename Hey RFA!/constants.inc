@@ -43,6 +43,10 @@
  ; Buzzer configuration
  ; ======================================
  .EQU buzzer_pin = 6
- .EQU buzzer_test_compare_value = 70
-
  .EQU melody_note_count = 5
+ 
+ ; A4 = 440 Hz
+ ; 62,500/880 (440*2 Squarewave) = approx 71 ticks between compare values.
+ ; .EQU buzzer_test_compare_value = 70
+
+ 

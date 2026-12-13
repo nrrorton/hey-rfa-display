@@ -24,7 +24,6 @@ reset_handler:
 	CLI
 
 	; Initializing the stack pointer
-	; C equivalent: SP = RAMEND;
 	LDI R16, HIGH(RAMEND)
 	OUT SPH, R16
 	LDI R16, LOW(RAMEND)
@@ -36,6 +35,7 @@ reset_handler:
 
 	CALL display_clear
 
+	; Stores our character index.
 	LDI R20, 0
 
 	LDI R16, 0
@@ -43,15 +43,15 @@ reset_handler:
 
 	CALL initialize_timer1
 
-
 	CALL stop_buzzer
 	CALL initialize_melody
 
 
-	; Set global interrupt enable.
 	SEI
 
-	
+
+
+
 
 
 
@@ -86,7 +86,7 @@ main_loop:
 	CPI R16, 0
 
 	; If there isn't a pending button event
-	; skip to processing character even.
+	; skip to processing character event.
 	BREQ process_character_event
 
 	; Clear the flag

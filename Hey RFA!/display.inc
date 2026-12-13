@@ -5,12 +5,15 @@
 
 ; ================================================
 ; Display clear
-; Simply turning off all LEDs
+; Simply turning off all LEDs. Rows are active
+; HIGH and col are active LOW.
 ; ================================================
 
 
 display_clear:
 
+	; R25 represents row selection byte.
+	; R24 is for the col. 
 	LDI R25, 0x00
 	LDI R24, 0xFF
 

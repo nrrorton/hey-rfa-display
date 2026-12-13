@@ -31,6 +31,8 @@ initialize_button:
 
 ; ======================================
 ; Read button state
+; Converting the acive-LOW representation
+; into an active-HIGH representation.
 ; ======================================
 
 read_button:
@@ -60,7 +62,6 @@ update_button:
 	; returned by read_button
 	CP R16, R17
 
-	; Branch if they are unequal
 	BRNE button_state_changed
 
 	; Reset the debounce counter if not
@@ -94,10 +95,10 @@ button_state_changed:
 	CPI R16, 0
 
 	; If it's not pressed, we move on without setting event.
+	; At this point, it's a validated release.
 	BREQ button_update_done
 
-	; If it is, set button_press_pending
-	; R16 must be one if we're here.
+	; If it is, set button_press_pending flag.
 	STS button_press_pending, R16
 
 

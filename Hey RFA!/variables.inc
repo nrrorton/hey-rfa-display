@@ -28,6 +28,6 @@ melody_active:
 note_index:
 	.BYTE 1
 
-note_remaining:
+note_time_remaining:
 	.BYTE 1
 
